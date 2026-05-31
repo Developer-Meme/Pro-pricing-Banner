@@ -4,7 +4,9 @@ A clean, responsive pricing page built with React, TanStack Start, Tailwind CSS 
 
 Supports **dark and light modes** with a toggle, and features three tiers: Hobby (free), Pro (highlighted), and Enterprise (custom).
 
-![Preview](./docs/preview-dark.png)
+| Dark mode | Light mode |
+|---|---|
+| ![Dark mode preview](./docs/preview-dark.png) | ![Light mode preview](./docs/preview-light.png) |
 
 ---
 
